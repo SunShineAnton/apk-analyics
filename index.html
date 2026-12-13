@@ -1,4 +1,4 @@
-
+<!-- 
 <!DOCTYPE html>
 <html>
 <head>
@@ -9,5 +9,239 @@
     </script>
 </head>
 <body>
+</body>
+</html> 
+-->
+
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <title>Аналитические витрины АПК</title>
+
+    <style>
+        :root {
+            --primary: #173b32;
+            --secondary: #52645b;
+            --background: #f5f7f5;
+            --border: #dce4de;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background: var(--background);
+            color: var(--primary);
+            font-family: Arial, Helvetica, sans-serif;
+            line-height: 1.65;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        header {
+            background: var(--primary);
+            height: 12px;
+        }
+
+        main {
+            width: 100%;
+            max-width: 1100px;
+            margin: auto;
+            padding: 65px 30px;
+            flex: 1;
+        }
+
+        .eyebrow {
+            font-size: 11px;
+            letter-spacing: 2px;
+            color: var(--secondary);
+            text-transform: uppercase;
+        }
+
+        h1 {
+            font-size: clamp(28px, 4vw, 44px);
+            line-height: 1.25;
+            font-weight: 600;
+            margin: 25px 0;
+        }
+
+        .description {
+            font-size: 18px;
+            color: var(--secondary);
+            max-width: 900px;
+        }
+
+        .technologies {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 30px;
+            padding: 30px 0;
+            margin: 35px 0;
+            border-top: 1px solid var(--border);
+            border-bottom: 1px solid var(--border);
+        }
+
+        .tech-label {
+            font-size: 13px;
+            color: var(--secondary);
+        }
+
+        .tech-name {
+            font-size: 26px;
+            font-weight: 600;
+            margin-top: 5px;
+        }
+
+        h2 {
+            font-size: 21px;
+            font-weight: 600;
+        }
+
+        .functions {
+            color: var(--secondary);
+            font-size: 16px;
+        }
+
+        .functions li {
+            margin-bottom: 8px;
+        }
+
+        .platform {
+            margin-top: 40px;
+            padding: 25px;
+            border: 1px solid var(--border);
+            background: #e8eee9;
+            border-radius: 8px;
+        }
+
+        .platform-title {
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: 8px;
+        }
+
+        .platform-status {
+            font-size: 14px;
+            color: var(--secondary);
+        }
+
+        footer {
+            padding: 22px 30px;
+            background: var(--primary);
+            color: #d5e1da;
+            text-align: center;
+            font-size: 12px;
+        }
+
+        @media (max-width: 600px) {
+            main {
+                padding: 35px 22px;
+            }
+
+            .technologies {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+
+            .description {
+                font-size: 16px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header></header>
+
+    <main>
+
+        <div class="eyebrow">
+            Информационно-аналитическая система
+        </div>
+
+        <h1>
+            Программный комплекс формирования и обработки
+            аналитических витрин данных предприятий
+            агропромышленного комплекса
+        </h1>
+
+        <p class="description">
+            Программный комплекс предназначен для консолидации,
+            обработки и аналитического представления данных
+            о деятельности предприятий агропромышленного
+            комплекса Российской Федерации.
+        </p>
+
+        <section class="technologies">
+            <div>
+                <div class="tech-label">
+                    Хранение и обработка данных
+                </div>
+                <div class="tech-name">ClickHouse</div>
+            </div>
+
+            <div>
+                <div class="tech-label">
+                    Аналитическая визуализация
+                </div>
+                <div class="tech-name">Apache Superset</div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Функциональные возможности</h2>
+
+            <ul class="functions">
+                <li>
+                    Интеграция и стандартизация данных
+                    предприятий АПК.
+                </li>
+                <li>
+                    Формирование специализированных
+                    аналитических витрин данных.
+                </li>
+                <li>
+                    Территориальный и отраслевой анализ.
+                </li>
+                <li>
+                    Исследование финансово-экономических
+                    показателей предприятий.
+                </li>
+                <li>
+                    Контроль качества и полноты данных.
+                </li>
+                <li>
+                    Формирование интерактивных графиков,
+                    таблиц и аналитических панелей.
+                </li>
+            </ul>
+        </section>
+
+        <section class="platform">
+            <div class="platform-title">
+                Аналитическая платформа
+            </div>
+
+            <div class="platform-status">
+                Ведутся работы по развёртыванию публичного
+                интерфейса программного комплекса.
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        Уральский государственный экономический университет
+        · 2026
+    </footer>
+
 </body>
 </html>
